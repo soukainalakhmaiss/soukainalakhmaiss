@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="100%">
+  <style>
+    .title { font: 700 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #f97316; }
+    .sub { font: 400 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #8b949e; }
+    .desc { font: 400 13px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #c9d1d9; }
+    .pill-bg { fill: #f97316; fill-opacity: 0.14; stroke: #f97316; stroke-width: 1; stroke-opacity: 0.5; }
+    .pill-txt { font: 600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #fb923c; text-anchor: middle; }
+    .card { fill: #0d1117; stroke: #f97316; stroke-width: 1.2; stroke-opacity: 0.55; }
+  </style>
+
+  
+  <rect x="4" y="4" width="438" height="148" rx="12" class="card" />
+  <text x="26" y="38" class="title">smart-firewall-ai</text>
+  <text x="26" y="56" class="sub">Machine Learning · Cybersecurity</text>
+  <text x="26" y="84" class="desc">Random Forest intrusion detection system trained on 8,000</text>
+  <text x="26" y="102" class="desc">network flows with an interactive Streamlit dashboard.</text>
+  <rect x="26" y="116" width="60" height="22" rx="11" class="pill-bg" /><text x="56" y="131" class="pill-txt">Python</text>
+  <rect x="94" y="116" width="90" height="22" rx="11" class="pill-bg" /><text x="139" y="131" class="pill-txt">scikit-learn</text>
+  <rect x="192" y="116" width="76" height="22" rx="11" class="pill-bg" /><text x="230" y="131" class="pill-txt">Streamlit</text>
+
+  
+  <rect x="458" y="4" width="438" height="148" rx="12" class="card" />
+  <text x="480" y="38" class="title">projet-nosql-parcours-formation</text>
+  <text x="480" y="56" class="sub">Graph Database · Recommendation Engine</text>
+  <text x="480" y="84" class="desc">Training path engine syncing MongoDB &amp; Neo4j (1,056 nodes,</text>
+  <text x="480" y="102" class="desc">5,666 relationships) with full CRUD and Streamlit UI.</text>
+  <rect x="480" y="116" width="58" height="22" rx="11" class="pill-bg" /><text x="509" y="131" class="pill-txt">Neo4j</text>
+  <rect x="546" y="116" width="76" height="22" rx="11" class="pill-bg" /><text x="584" y="131" class="pill-txt">MongoDB</text>
+  <rect x="630" y="116" width="60" height="22" rx="11" class="pill-bg" /><text x="660" y="131" class="pill-txt">Python</text>
+
+  
+  <rect x="4" y="168" width="438" height="148" rx="12" class="card" />
+  <text x="26" y="202" class="title">Gestion Centre de Formation</text>
+  <text x="26" y="220" class="sub">Full-Stack · Graph Queries</text>
+  <text x="26" y="248" class="desc">Full-stack platform with ASP.NET Core, SQL Server Graph</text>
+  <text x="26" y="266" class="desc">(SHORTEST_PATH), React Flow visualization &amp; PDF export.</text>
+  <rect x="26" y="280" width="58" height="22" rx="11" class="pill-bg" /><text x="55" y="295" class="pill-txt">.NET 8</text>
+  <rect x="92" y="280" width="56" height="22" rx="11" class="pill-bg" /><text x="120" y="295" class="pill-txt">React</text>
+  <rect x="156" y="280" width="84" height="22" rx="11" class="pill-bg" /><text x="198" y="295" class="pill-txt">TypeScript</text>
+
+  
+  <rect x="458" y="168" width="438" height="148" rx="12" class="card" />
+  <text x="480" y="202" class="title">ManageIA (n8n Workflows)</text>
+  <text x="480" y="220" class="sub">Automation · Mobile</text>
+  <text x="480" y="248" class="desc">Sales &amp; purchasing analysis automation pipelines built</text>
+  <text x="480" y="266" class="desc">with n8n integrated into the React Native ManageIA app.</text>
+  <rect x="480" y="280" width="46" height="22" rx="11" class="pill-bg" /><text x="503" y="295" class="pill-txt">n8n</text>
+  <rect x="534" y="280" width="96" height="22" rx="11" class="pill-bg" /><text x="582" y="295" class="pill-txt">React Native</text>
+</svg>
