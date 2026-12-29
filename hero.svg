@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="100%" height="100%">
   <defs>
     
-    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#10b981" />
-      <stop offset="100%" stop-color="#059669" />
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="100%" stop-color="#ea580c" />
     </linearGradient>
 
     
     <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#10b981" stop-opacity="0.25" />
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.25" />
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
     </radialGradient>
 
     
     <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#30363d" />
-      <stop offset="50%" stop-color="#10b981" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#f97316" stop-opacity="0.5" />
       <stop offset="100%" stop-color="#30363d" />
     </linearGradient>
   </defs>
@@ -27,13 +27,13 @@
   <circle cx="940" cy="175" r="180" fill="url(#glow)" />
 
   
-  <circle cx="620" cy="60" r="4" fill="#10b981" opacity="0.6" />
-  <circle cx="710" cy="290" r="5" fill="#10b981" opacity="0.4" />
-  <circle cx="1110" cy="80" r="3" fill="#34d399" opacity="0.7" />
-  <circle cx="1080" cy="270" r="4" fill="#059669" opacity="0.6" />
+  <circle cx="620" cy="60" r="4" fill="#f97316" opacity="0.6" />
+  <circle cx="710" cy="290" r="5" fill="#f97316" opacity="0.4" />
+  <circle cx="1110" cy="80" r="3" fill="#fb923c" opacity="0.7" />
+  <circle cx="1080" cy="270" r="4" fill="#ea580c" opacity="0.6" />
 
   
-  <g stroke="#10b981" stroke-width="2" opacity="0.85">
+  <g stroke="#f97316" stroke-width="2" opacity="0.85">
     
     <line x1="860" y1="110" x2="940" y2="175" opacity="0.4" />
     <line x1="860" y1="240" x2="940" y2="175" opacity="0.4" />
@@ -47,36 +47,36 @@
     <line x1="860" y1="110" x2="860" y2="240" opacity="0.25" />
 
     
-    <circle cx="940" cy="175" r="115" fill="none" stroke="#10b981" stroke-width="1" stroke-dasharray="6,6" opacity="0.35" />
+    <circle cx="940" cy="175" r="115" fill="none" stroke="#f97316" stroke-width="1" stroke-dasharray="6,6" opacity="0.35" />
 
     
-    <circle cx="860" cy="110" r="8" fill="#0d1117" stroke="#34d399" stroke-width="2.5" />
-    <circle cx="860" cy="240" r="8" fill="#0d1117" stroke="#34d399" stroke-width="2.5" />
-    <circle cx="950" cy="80" r="6" fill="#10b981" />
-    <circle cx="950" cy="270" r="6" fill="#10b981" />
-    <circle cx="1040" cy="120" r="9" fill="#0d1117" stroke="#10b981" stroke-width="2.5" />
-    <circle cx="1040" cy="230" r="9" fill="#0d1117" stroke="#10b981" stroke-width="2.5" />
+    <circle cx="860" cy="110" r="8" fill="#0d1117" stroke="#fb923c" stroke-width="2.5" />
+    <circle cx="860" cy="240" r="8" fill="#0d1117" stroke="#fb923c" stroke-width="2.5" />
+    <circle cx="950" cy="80" r="6" fill="#f97316" />
+    <circle cx="950" cy="270" r="6" fill="#f97316" />
+    <circle cx="1040" cy="120" r="9" fill="#0d1117" stroke="#f97316" stroke-width="2.5" />
+    <circle cx="1040" cy="230" r="9" fill="#0d1117" stroke="#f97316" stroke-width="2.5" />
     
-    <circle cx="940" cy="175" r="18" fill="#0d1117" stroke="#34d399" stroke-width="3" />
-    <circle cx="940" cy="175" r="8" fill="#10b981" />
+    <circle cx="940" cy="175" r="18" fill="#0d1117" stroke="#fb923c" stroke-width="3" />
+    <circle cx="940" cy="175" r="8" fill="#f97316" />
   </g>
 
   
   <g font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif">
     
-    <text x="70" y="95" font-size="15" font-weight="600" letter-spacing="2.5" fill="#10b981">GET TO KNOW ME</text>
+    <text x="70" y="95" font-size="15" font-weight="600" letter-spacing="2.5" fill="#f97316">GET TO KNOW ME</text>
 
     
     <text x="70" y="155" font-size="56" font-weight="800" fill="#f0f6fc">Hi, I'm Soukaina</text>
 
     
-    <text x="70" y="200" font-size="26" font-weight="600" fill="#34d399">AI Engineering Student &amp; Full-Stack Dev</text>
+    <text x="70" y="200" font-size="26" font-weight="600" fill="#fb923c">AI Engineering Student &amp; Full-Stack Dev</text>
 
     
     <text x="70" y="238" font-size="16" fill="#8b949e">4th Year Engineering @ EMSI Casablanca · AI Specialization</text>
 
     
-    <rect x="70" y="265" width="290" height="36" rx="18" fill="url(#emeraldGrad)" />
+    <rect x="70" y="265" width="290" height="36" rx="18" fill="url(#orangeGrad)" />
     <text x="215" y="288" font-size="14" font-weight="700" fill="#0d1117" text-anchor="middle" letter-spacing="0.5">Open to Internships &amp; Collabs</text>
   </g>
 </svg>
