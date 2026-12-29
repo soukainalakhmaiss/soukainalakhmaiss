@@ -1,14 +1,26 @@
-<!-- Action Badges (Solid & Clickable) -->
+<!-- Hero Banner -->
+<p align="center">
+  <img src="./hero.svg" alt="Hero Banner" width="100%" />
+</p>
+
+<!-- Social Badges (Centered) -->
 <p align="center">
   <a href="https://linkedin.com/in/YOUR-LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-10b981?style=for-the-badge&logo=linkedin&logoColor=0d1117" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-10b981?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  &nbsp;
   <a href="mailto:YOUR-EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-10b981?style=for-the-badge&logo=gmail&logoColor=0d1117" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/soukainalakhmaiss?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-1f2937?style=for-the-badge&logo=github&logoColor=10b981" alt="Repositories" />
+    <img src="https://img.shields.io/badge/EMAIL-10b981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
+
+---
+
+###  About Me
+
+```javascript
+const developer = {
+  name: "Your Name",
+  education: "4th year Computer Science / Engineering",
+  focus: ["AI Agents", "LLMs", "Full-Stack Web"],
+  lookingFor: "Remote Internship / Freelance"
+};
