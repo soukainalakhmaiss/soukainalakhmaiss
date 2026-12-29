@@ -17,10 +17,7 @@
 
 ###  About Me
 
-```javascript
-const developer = {
-  name: "Your Name",
-  education: "4th year Computer Science / Engineering",
-  focus: ["AI Agents", "LLMs", "Full-Stack Web"],
-  lookingFor: "Remote Internship / Freelance"
-};
+I'm a 4th-year Engineering student specializing in **Artificial Intelligence** at **EMSI Casablanca**. I enjoy understanding the math and architecture behind the systems I build—from training machine learning models from scratch to designing graph databases and full-stack web applications.
+
+Right now, I'm focused on strengthening my core AI engineering skills and working with tools like Python, PyTorch, scikit-learn, Neo4j, .NET, and React. I'm currently looking for a **2027 Summer AI Engineering Internship** (with potential to grow into a PFE) and open to collaborating on interesting AI or software projects.
+
